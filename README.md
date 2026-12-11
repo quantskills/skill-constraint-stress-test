@@ -1,3 +1,19 @@
+<!-- LIANGSHUYUAN:BADGE:START -->
+<div align="center">
+
+[![量枢院](https://img.shields.io/static/v1?label=%E9%87%8F%E6%9E%A2%E9%99%A2&message=Quant+Pivot+Academy&color=0f172a&style=for-the-badge)](https://lsy.quant789.com/)
+[![期次](https://img.shields.io/static/v1?label=%E6%9C%9F%E6%AC%A1&message=%E9%87%8F%E6%9E%A2%E9%99%A2%E5%9B%9B%E6%9C%9F&color=0e6ba8&style=for-the-badge)](https://github.com/quantskills/LiangShuYuan)
+[![成员](https://img.shields.io/static/v1?label=%E9%87%8F%E6%9E%A2%E9%99%A2%E6%88%90%E5%91%98&message=%E5%BE%B7%E5%B7%9E%E6%89%91%E5%A4%A7%E7%81%AB%F0%9F%94%A5&color=d97706&style=for-the-badge)](https://lsy.quant789.com/honors)
+
+**🏛️ 量枢院（Quant Pivot Academy）共创成果** · **量枢院四期（2026年11月）** · 编号 `LSY04-Q9` · 作者：**德州扑大火🔥**
+
+量枢院是 PandaAI 生态中的 AI 量化研究共建社区 · [🏛️ 量枢院官网](https://lsy.quant789.com/) · [🏆 公开荣誉榜](https://lsy.quant789.com/honors) · [📚 全部往期成果](https://github.com/quantskills/LiangShuYuan) · [🌐 三平台策略展厅](https://quantskills.github.io/LiangShuYuan/)
+
+</div>
+
+---
+<!-- LIANGSHUYUAN:BADGE:END -->
+
 # AI 交易员约束压力测试与故障注入回放
 
 QuantSkills 社区发布维护者：[abgyjaguo](https://github.com/abgyjaguo)。
